@@ -14,6 +14,7 @@ I'm a full-stack developer who enjoys building applications across system progra
 
 | Project | Description | Language / Stack |
 |---------|-------------|------------------|
+| [sharpgame](https://github.com/donttouchmyspagget420/sharpgame) | ASP.NET Core Rock-Paper-Scissors-style game with configurable moves and cryptographic commitment verification | C#, JavaScript, ASP.NET Core |
 | [MovieStoreShowcaseSharp](https://github.com/donttouchmyspagget420/MovieStoreShowcaseSharp) | ASP.NET Core movie showcase with movie browsing and showcase API endpoints | C#, ASP.NET Core, Entity Framework |
 | [AdminPanelRepoSharp](https://github.com/donttouchmyspagget420/AdminPanelRepoSharp) | Admin panel application with authentication, user management, middleware, services, and database migrations | C#, ASP.NET Core, Entity Framework |
 | [notalite](https://github.com/donttouchmyspagget420/notalite) | Markdown notes application with folders, tags, linked notes, sharing, trash, administration, PDF/Markdown export, and AI-assisted editing | Python, JavaScript, Flask |

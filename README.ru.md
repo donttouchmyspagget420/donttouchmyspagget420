@@ -14,6 +14,7 @@
 
 | Проект | Описание | Язык / стек |
 |--------|----------|-------------|
+| [sharpgame](https://github.com/donttouchmyspagget420/sharpgame) | Игра в стиле «Камень-ножницы-бумага» на ASP.NET Core с настройкой ходов и криптографической проверкой обязательства | C#, JavaScript, ASP.NET Core |
 | [MovieStoreShowcaseSharp](https://github.com/donttouchmyspagget420/MovieStoreShowcaseSharp) | Витрина фильмов на ASP.NET Core с просмотром кино и API для витрины | C#, ASP.NET Core, Entity Framework |
 | [AdminPanelRepoSharp](https://github.com/donttouchmyspagget420/AdminPanelRepoSharp) | Панель администратора с аутентификацией, управлением пользователями, middleware, сервисами и миграциями базы данных | C#, ASP.NET Core, Entity Framework |
 | [notalite](https://github.com/donttouchmyspagget420/notalite) | Приложение для Markdown-заметок с папками, тегами, связанными заметками, совместным доступом, корзиной, администрированием, экспортом в PDF/Markdown и ИИ-помощником | Python, JavaScript, Flask |
