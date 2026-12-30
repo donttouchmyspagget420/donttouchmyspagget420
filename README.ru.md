@@ -2,18 +2,20 @@
 
 [🇬🇧 English version](README.md)
 
-Я full-stack-разработчик, который любит создавать приложения для системного программирования, настольных программ и веба. Я работаю с C++, Python, PHP, JavaScript, Java, TypeScript, Lua, HTML и CSS.
+Я full-stack-разработчик, который любит создавать приложения для системного программирования, настольных программ и веба. Я работаю с C#, C++, Python, PHP, JavaScript, Java, TypeScript, Lua, HTML и CSS.
 
 ## 🛠️ Технологии
 
-**Языки:** C++, Python, PHP, JavaScript, Java, TypeScript, Lua, HTML, CSS
+**Языки:** C#, C++, Python, PHP, JavaScript, Java, TypeScript, Lua, HTML, CSS
 
-**Фреймворки и инструменты:** Flask, SQLAlchemy, CMake, FLTK, Bootstrap, MariaDB/MySQL, Neovim, Arch Linux, Hyprland
+**Фреймворки и инструменты:** ASP.NET Core, Entity Framework, Docker, Flask, SQLAlchemy, CMake, FLTK, Bootstrap, MariaDB/MySQL, Neovim, Arch Linux, Hyprland
 
 ## 💼 Публичные репозитории
 
 | Проект | Описание | Язык / стек |
 |--------|----------|-------------|
+| [MovieStoreShowcaseSharp](https://github.com/donttouchmyspagget420/MovieStoreShowcaseSharp) | Витрина фильмов на ASP.NET Core с просмотром кино и API для витрины | C#, ASP.NET Core, Entity Framework |
+| [AdminPanelRepoSharp](https://github.com/donttouchmyspagget420/AdminPanelRepoSharp) | Панель администратора с аутентификацией, управлением пользователями, middleware, сервисами и миграциями базы данных | C#, ASP.NET Core, Entity Framework |
 | [notalite](https://github.com/donttouchmyspagget420/notalite) | Приложение для Markdown-заметок с папками, тегами, связанными заметками, совместным доступом, корзиной, администрированием, экспортом в PDF/Markdown и ИИ-помощником | Python, JavaScript, Flask |
 | [JenylOku](https://github.com/donttouchmyspagget420/JenylOku) | Многоязычная образовательная платформа для просмотра предметов, тем, конспектов и видеоматериалов на YouTube | PHP, JavaScript, MariaDB |
 | [chatApp](https://github.com/donttouchmyspagget420/chatApp) | Приложение для обмена сообщениями в реальном времени с отдельными клиентской и серверной частями | C++, CMake |

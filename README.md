@@ -2,18 +2,20 @@
 
 [🇷🇺 Русская версия](README.ru.md)
 
-I'm a full-stack developer who enjoys building applications across system programming, desktop software, and the web. I work with C++, Python, PHP, JavaScript, Java, TypeScript, Lua, HTML, and CSS.
+I'm a full-stack developer who enjoys building applications across system programming, desktop software, and the web. I work with C#, C++, Python, PHP, JavaScript, Java, TypeScript, Lua, HTML, and CSS.
 
 ## 🛠️ Tech Stack
 
-**Languages:** C++, Python, PHP, JavaScript, Java, TypeScript, Lua, HTML, CSS
+**Languages:** C#, C++, Python, PHP, JavaScript, Java, TypeScript, Lua, HTML, CSS
 
-**Frameworks & tools:** Flask, SQLAlchemy, CMake, FLTK, Bootstrap, MariaDB/MySQL, Neovim, Arch Linux, Hyprland
+**Frameworks & tools:** ASP.NET Core, Entity Framework, Docker, Flask, SQLAlchemy, CMake, FLTK, Bootstrap, MariaDB/MySQL, Neovim, Arch Linux, Hyprland
 
 ## 💼 Public Repositories
 
 | Project | Description | Language / Stack |
 |---------|-------------|------------------|
+| [MovieStoreShowcaseSharp](https://github.com/donttouchmyspagget420/MovieStoreShowcaseSharp) | ASP.NET Core movie showcase with movie browsing and showcase API endpoints | C#, ASP.NET Core, Entity Framework |
+| [AdminPanelRepoSharp](https://github.com/donttouchmyspagget420/AdminPanelRepoSharp) | Admin panel application with authentication, user management, middleware, services, and database migrations | C#, ASP.NET Core, Entity Framework |
 | [notalite](https://github.com/donttouchmyspagget420/notalite) | Markdown notes application with folders, tags, linked notes, sharing, trash, administration, PDF/Markdown export, and AI-assisted editing | Python, JavaScript, Flask |
 | [JenylOku](https://github.com/donttouchmyspagget420/JenylOku) | Multilingual educational platform for subjects, themes, topics, summaries, and YouTube resources | PHP, JavaScript, MariaDB |
 | [chatApp](https://github.com/donttouchmyspagget420/chatApp) | Real-time chat application with separate client and server components | C++, CMake |
